@@ -330,8 +330,6 @@ def dashboard():
     for incident in incidents:
         incident["scope"] = incident_scope(incident, user_id)
 
-    # Graphiques : moyenne par heure sur les 24 dernières heures, tous les appareils du foyer.
-    # generate_series garantit 24 points, même pour les heures sans mesure (valeur nulle).
     hours = db().execute(
         "SELECT g.h AS hour, "
         "avg(m.latency_ms) FILTER (WHERE m.status = 'online') AS latency, "

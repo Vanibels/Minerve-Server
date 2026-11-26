@@ -17,7 +17,8 @@
 <img class="hero-img" src="{{ url_for('static', filename='hero.png') }}" alt="">
 {% else %}
 <div class="card mock" aria-label="Aperçu du tableau de bord, données d'exemple">
-<div class="label">Aperçu · données d'exemple</div>
+    <img src="{{ url_for('static', filname='') }}" alt="">
+<!--div class="label">Aperçu · données d'exemple</div>
 <div class="kpis">
 <div><div class="muted">Disponibilité</div><div class="big">99,2 %</div></div>
 <div><div class="muted">Latence moyenne</div><div class="big">34 ms</div></div>
@@ -26,6 +27,7 @@
 <i style="height:46%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:58%"></i><i style="height:50%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:45%"></i><i style="height:100%" class="bad"></i><i style="height:70%"></i><i style="height:54%"></i><i style="height:47%"></i><i style="height:51%"></i><i style="height:43%"></i><i style="height:49%"></i><i style="height:56%"></i><i style="height:45%"></i><i style="height:48%"></i>
 </div>
 <div class="row"><span>Dernière coupure : 1 min 30 s</span><span class="pill s-en">en ligne</span></div>
+-->
 </div>
 {% endif %}
 </section>

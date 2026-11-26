@@ -108,7 +108,6 @@
     options: options(),
   });
 
-  // Couleurs reprises du thème (clair ou sombre), mises à jour quand on le change
   function applyTheme() {
     const accent = color('--accent');
     const grid = color('--line');
@@ -126,8 +125,7 @@
     }
   }
   applyTheme();
-  new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-})();
+  new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });})();
 </script>
 {% endif %}
 {% endblock %}
