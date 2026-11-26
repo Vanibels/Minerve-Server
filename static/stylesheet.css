@@ -1,19 +1,20 @@
 :root{
   color-scheme:light;
-  --bg:#f7f8ff;--card:#ffffff;--text:#06064f;--muted:#6f6f9c;--soft:#8a8ab0;--line:#e6e8f5;
-  --navy:#06064f;--btn-navy:#06064f;--blue:#0076d6;--blue-hover:#0062b8;--accent-text:#0076d6;
-  --ok:#0b6b3a;--ok-bg:#d7f7e4;--bad:#b3261e;--bad-bg:#ffe3e0;--warn:#8a5a00;--warn-bg:#fff0c2;--neutral-bg:#eef0fb;
-  --shadow:0 10px 30px rgba(6,6,79,.06);--shadow-lg:0 20px 50px rgba(6,6,79,.10);--head:rgba(247,248,255,.86);
+  /* NB : --blue = accent principal, maintenant VERT (nom de variable gardé pour ne pas tout renommer) */
+  --bg:#f6fbf8;--card:#ffffff;--text:#0b2e1f;--muted:#5f7a6d;--soft:#82998d;--line:#dfeee6;
+  --navy:#0b2e1f;--btn-navy:#0b2e1f;--blue:#15803d;--blue-hover:#166534;--accent-text:#15803d;
+  --ok:#0b6b3a;--ok-bg:#d7f7e4;--bad:#b3261e;--bad-bg:#ffe3e0;--warn:#8a5a00;--warn-bg:#fff0c2;--neutral-bg:#eaf6ef;
+  --shadow:0 10px 30px rgba(11,46,31,.06);--shadow-lg:0 20px 50px rgba(11,46,31,.10);--head:rgba(246,251,248,.86);
   --focus-ring:color-mix(in srgb,var(--blue) 20%,transparent);
   --stats-bg:var(--blue);
   --font-head:"Ubuntu","Segoe UI",system-ui,sans-serif;--font-body:"Poppins","Segoe UI",system-ui,sans-serif;
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --bg:#0a0b26;--card:#12143a;--text:#f2f3ff;--muted:#a9abd6;--soft:#8c8fc0;--line:#25275a;
-  --navy:#f2f3ff;--btn-navy:#2d30a8;--accent-text:#5db3ff;
-  --ok:#5fd29a;--ok-bg:#12352a;--bad:#ff8a80;--bad-bg:#3b1a1c;--warn:#f1bf6b;--warn-bg:#3a2c0f;--neutral-bg:#1b1d4a;
-  --shadow:0 10px 30px rgba(0,0,0,.35);--shadow-lg:0 20px 50px rgba(0,0,0,.45);--head:rgba(10,11,38,.86);
+  --bg:#07140e;--card:#0e2218;--text:#eefaf3;--muted:#a3c4b2;--soft:#86a897;--line:#1d3a2b;
+  --navy:#eefaf3;--btn-navy:#1f7a4a;--accent-text:#4ade80;
+  --ok:#5fd29a;--ok-bg:#12352a;--bad:#ff8a80;--bad-bg:#3b1a1c;--warn:#f1bf6b;--warn-bg:#3a2c0f;--neutral-bg:#14301f;
+  --shadow:0 10px 30px rgba(0,0,0,.35);--shadow-lg:0 20px 50px rgba(0,0,0,.45);--head:rgba(7,20,14,.86);
 }
 
 /* ---------- Base ---------- */
