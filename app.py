@@ -9,7 +9,10 @@ from datetime import datetime, timezone
 from functools import wraps
 
 import psycopg
-from flask import (Flask, abort, flash, g, jsonify, redirect, render_template, request, session, url_for)
+from flask import (
+    Flask, abort, flash, g, jsonify, redirect, render_template, request,
+    send_from_directory, session, url_for,
+)
 from psycopg.rows import dict_row
 from werkzeug.middleware.proxy_fix import ProxyFix
 from werkzeug.security import check_password_hash, generate_password_hash
@@ -178,6 +181,24 @@ def index():
         stats = None
     return render_template("landing.html", stats=stats)
 
+@app.route("/download")
+def download():
+    app_dir = os.path.join(app.static_folder, "app")
+    files = []
+    if os.path.isdir(app_dir):
+        with os.scandir(app_dir) as entries:
+            files = sorted(
+                entry.name for entry in entries
+                if entry.is_file(follow_symlinks=False) and not entry.name.startswith(".")
+            )
+    return render_template("download.html", files=files)
+
+
+@app.route("/download/<path:filename>")
+def download_file(filename):
+    return send_from_directory(
+        os.path.join(app.static_folder, "app"), filename, as_attachment=True
+    )
 
 @app.route("/register", methods=["GET", "POST"])
 def register():

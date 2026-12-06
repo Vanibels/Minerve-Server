@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Télécharger l'agent{% endblock %}
+{% block content %}
+<section class="download-page">
+<div class="download-intro">
+<span class="label">Minerve</span>
+<h1>Télécharger l'agent</h1>
+<p class="lead">Installe l'agent Minerve sur ton appareil pour mesurer la qualité de ta connexion et retrouver tes résultats sur ton tableau de bord.</p>
+</div>
+
+{% if files %}
+<div class="download-list">
+{% for file in files %}
+<article class="card download-card">
+<div class="download-file">
+<span class="download-icon" aria-hidden="true">
+<svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+</span>
+<div>
+<h2>{{ file }}</h2>
+<p class="muted">Fichier d'installation Minerve</p>
+</div>
+</div>
+<a class="btn blue download-button" href="{{ url_for('download_file', filename=file) }}">Télécharger</a>
+</article>
+{% endfor %}
+</div>
+{% else %}
+<div class="card download-empty">
+<h2>Le téléchargement arrive bientôt</h2>
+<p class="muted">Le fichier d'installation n'est pas encore disponible. Reviens consulter cette page un peu plus tard.</p>
+</div>
+{% endif %}
+</section>
+{% endblock %}
