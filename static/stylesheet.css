@@ -164,3 +164,22 @@ footer{padding:28px 0;color:var(--soft);font-size:13px}
 @media (max-width:560px){
   nav a.hide-sm,.user-email{display:none}
 }
+
+/* ---------- Page de téléchargement ---------- */
+.download-page{max-width:760px;margin:42px auto 0}
+.download-intro .label{display:inline-block;margin-bottom:8px;color:var(--accent-text)}
+.download-intro .lead{margin-bottom:28px}
+.download-list{display:grid;gap:14px}
+.download-card{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0}
+.download-file{display:flex;align-items:center;gap:16px;min-width:0}
+.download-icon{width:48px;height:48px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:12px;background:var(--neutral-bg);color:var(--accent-text)}
+.download-icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.download-card h2,.download-empty h2{margin:0 0 4px;font-size:17px;overflow-wrap:anywhere}
+.download-file p,.download-empty p{margin:0}
+.download-button{flex:none}
+.download-empty{margin:0}
+@media (max-width:560px){
+  .download-page{margin-top:24px}
+  .download-card{align-items:flex-start;flex-direction:column}
+  .download-button{width:100%}
+}
