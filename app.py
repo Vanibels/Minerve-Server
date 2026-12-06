@@ -178,6 +178,9 @@ def index():
         stats = None
     return render_template("landing.html", stats=stats)
 
+@app.route("/download")
+def download():
+    return render_template("download.html")
 
 @app.route("/register", methods=["GET", "POST"])
 def register():
